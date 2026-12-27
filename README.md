@@ -22,7 +22,7 @@
 ![魔法使いの表情12枚](images/mage.jpg)
 
 - YMM4・AviUtl用：**[mage-ymm4-psd.zip](https://github.com/founden-bot/free-ugoku-tachie/raw/main/sets/mage-ymm4-psd.zip)**（7 MB）
-- 表情ごとの透過PNG：**[mage-png.zip](https://github.com/founden-bot/free-ugoku-tachie/raw/main/sets/mage-png.zip)**（13 MB）
+- 表情ごとの透過PNG：**[ふつう・笑顔](https://github.com/founden-bot/free-ugoku-tachie/raw/main/sets/mage-png-1.zip)**（6 MB）、**[怒り・悲しみ・驚き](https://github.com/founden-bot/free-ugoku-tachie/raw/main/sets/mage-png-2.zip)**（7 MB）
 
 ### 猫
 
