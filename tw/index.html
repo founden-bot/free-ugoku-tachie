@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免費 PNGTuber 角色 5 款：會說話、會眨眼，可商用</title>
+<meta name="description" content="5 款免費的 PNGTuber 角色，每款有 5 種表情、張嘴與眨眼。可下載去背 PNG 與分層 PSD，用於直播、影片和遊戲。可商用，不需註冊。">
+<link rel="canonical" href="https://founden-bot.github.io/free-ugoku-tachie/tw/">
+<link rel="alternate" hreflang="ja" href="https://founden-bot.github.io/free-ugoku-tachie/">
+<link rel="alternate" hreflang="zh-TW" href="https://founden-bot.github.io/free-ugoku-tachie/tw/">
+<meta property="og:title" content="免費 PNGTuber 角色 5 款">
+<meta property="og:description" content="會說話、會眨眼，5 種表情。可商用，不需註冊。">
+<meta property="og:image" content="https://founden-bot.github.io/free-ugoku-tachie/images/all.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#111;font:16px/1.8 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:clamp(26px,6vw,38px);line-height:1.35;margin:0 0 12px;letter-spacing:-.01em}
+h2{font-size:21px;margin:44px 0 10px}
+p{margin:0 0 14px}
+a{color:#111;text-underline-offset:3px}
+#stage{position:relative;margin:24px 0 16px;border:1px solid #e5e5e5;border-radius:24px;background:#f6f6f6;display:flex;justify-content:center;overflow:hidden}
+#who{width:min(420px,88vw);aspect-ratio:1;background-repeat:no-repeat;background-size:400% 300%}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+button{font:inherit;font-size:15px;min-height:42px;padding:0 16px;border-radius:999px;border:1px solid #d4d4d4;background:#fff;color:#111;cursor:pointer}
+button[aria-pressed=true]{background:#111;color:#fff;border-color:#111}
+.get{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 8px}
+.get a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:14px;background:#111;color:#fff;text-decoration:none}
+.get a.second{background:#fff;color:#111;border:1px solid #d4d4d4}
+:focus-visible{outline:2px solid #111;outline-offset:3px}
+.small{font-size:14px;color:#555}
+li{margin:0 0 6px}
+</style>
+</head>
+<body>
+<main>
+<h1>免費 PNGTuber 角色 5 款</h1>
+<p>原創角色，會張嘴說話、會眨眼，還有 5 種表情。可用於直播、影片和遊戲實況。不需註冊，也不用付費。</p>
+<div id="stage"><div id="who" role="img" aria-label="邊說話邊眨眼的角色"></div></div>
+<div class="row" id="people" role="group" aria-label="角色"></div>
+<div class="row" id="moods" role="group" aria-label="表情"></div>
+<div class="row"><button type="button" id="talk" aria-pressed="true">說話</button></div>
+<div class="get" id="get"></div>
+<p class="small">去背 PNG 可直接用在 OBS、Veadotube 和視覺小說。PSD 把眼睛、嘴巴和身體分成不同圖層，並附上日本影片軟體 YMM4 用的素材資料夾。壓縮檔裡的說明檔是日文。</p>
+<h2>使用條件</h2>
+<ul>
+<li>可用於影片、直播、遊戲和縮圖，也可以商用。</li>
+<li>可以自由修改。這些角色是用 AI 製作的。</li>
+<li>請在說明欄註明「角色：Almighty」。</li>
+<li>請勿單獨販售素材，也請勿當成自己的作品發布。</li>
+</ul>
+<h2>怎麼使用</h2>
+<p>在 Veadotube 中建立角色，依序放入平常、張嘴與閉眼的圖片。在 OBS 中，可把表情圖片加為圖片來源，用快速鍵切換。圖片位置完全對齊，切換時不會跳動。有問題請到 <a href="https://github.com/founden-bot/free-ugoku-tachie/issues">GitHub</a> 告訴我們。</p>
+<h2>做一個你自己的角色</h2>
+<p>用一張圖片或一小段文字，就能做出會說話的角色。先看它動起來，決定收下才付款。</p>
+<div class="get"><a class="second" href="https://almighty.you/zh-tw/pngtuber-maker?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=tachie-tw">開啟 PNGTuber 製作工具</a></div>
+<p class="small">想要 3D 角色？這裡有 <a href="https://founden-bot.github.io/free-vrm-avatars/">5 款免費 VRM 虛擬形象</a>。</p>
+</main>
+<script>
+const people=[["girl","實況主女孩",["girl-png.zip"]],["mage","魔法師",["mage-png-1.zip","mage-png-2.zip"]],["cat","貓",["cat-png.zip"]],["frog","青蛙魔法師",["frog-png.zip"]],["robot","機器人",["robot-png.zip"]]];
+const moods=[["平常",0],["微笑",3],["生氣",5],["難過",7],["驚訝",9]];
+const base="https://github.com/founden-bot/free-ugoku-tachie/raw/main/sets/";
+const who=document.getElementById("who"),talk=document.getElementById("talk"),get=document.getElementById("get");
+let one=0,mood=0,on=!matchMedia("(prefers-reduced-motion: reduce)").matches,mouth=false,blink=false;
+function draw(){const k=blink&&mood===0&&!mouth?2:moods[mood][1]+(mouth?1:0);who.style.backgroundPosition=(k%4)*100/3+"% "+Math.floor(k/4)*50+"%"}
+function pills(box,list,now,pick){box.replaceChildren(...list.map(([,label],i)=>{const b=document.createElement("button");b.type="button";b.textContent=label;b.setAttribute("aria-pressed",String(i===now()));b.onclick=()=>{pick(i);[...box.children].forEach((c,n)=>c.setAttribute("aria-pressed",String(n===i)));draw()};return b}))}
+function show(i){one=i;const[id,label,png]=people[i];who.style.backgroundImage="url(../talk/"+id+".webp)";who.setAttribute("aria-label",label+"邊說話邊眨眼");
+const link=(file,text,second)=>{const a=document.createElement("a");a.href=base+file;a.textContent=text;if(second)a.className="second";return a};
+get.replaceChildren(...png.map((f,n)=>link(f,png.length>1?"下載去背 PNG（"+(n+1)+"）":"下載去背 PNG")),link(id+"-ymm4-psd.zip","PSD 圖層檔",true))}
+pills(document.getElementById("people"),people,()=>one,show);
+pills(document.getElementById("moods"),moods.map(m=>[m[1],m[0]]),()=>mood,i=>{mood=i});
+talk.setAttribute("aria-pressed",String(on));talk.onclick=()=>{on=!on;if(!on)mouth=false;talk.setAttribute("aria-pressed",String(on));draw()};
+let beat=0;setInterval(()=>{beat++;mouth=on&&beat%22<17&&Math.random()>.42;blink=beat%26<2;draw()},110);
+show(0);draw();
+</script>
+</body>
+</html>

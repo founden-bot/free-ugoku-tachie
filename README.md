@@ -6,7 +6,7 @@
 
 画像生成AIで作った立ち絵です。**[ブラウザで動きを見てから選ぶ](https://founden-bot.github.io/free-ugoku-tachie/)**こともできます。
 
-[English](#english)
+[English](#english) ・ [繁體中文](https://founden-bot.github.io/free-ugoku-tachie/tw/)
 
 ## ダウンロード
 
