@@ -4,7 +4,7 @@
 
 口パクとまばたき、5つの表情（ふつう・笑顔・怒り・悲しみ・驚き）が付いた、オリジナルの立ち絵素材です。解説動画、ゲーム実況、配信に使えます。登録もお支払いも不要です。個人でも法人でも、収益化した動画でも使えます。クレジットに「立ち絵：Almighty」と書いてください。
 
-画像生成AIで作った立ち絵です。[ブラウザで動きを見てから選ぶ](https://almighty.you/ja/ugoku-tachie-maker?utm_source=github&utm_medium=readme&utm_campaign=tachie)こともできます。
+画像生成AIで作った立ち絵です。**[ブラウザで動きを見てから選ぶ](https://founden-bot.github.io/free-ugoku-tachie/)**こともできます。
 
 [English](#english)
 

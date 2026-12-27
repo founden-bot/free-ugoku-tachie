@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>無料の動く立ち絵 5体（YMM4・AviUtl用）口パク・まばたき付き</title>
+<meta name="description" content="口パクとまばたき、表情5種が付いた無料の動く立ち絵5体。ゆっくりMovieMaker4の素材フォルダ、AviUtl用PSD、透過PNGをダウンロードできます。商用可、登録不要。">
+<link rel="canonical" href="https://founden-bot.github.io/free-ugoku-tachie/">
+<meta property="og:title" content="無料の動く立ち絵 5体（YMM4・AviUtl用）">
+<meta property="og:description" content="口パク・まばたき・表情5種。商用可、登録不要。">
+<meta property="og:image" content="https://founden-bot.github.io/free-ugoku-tachie/images/all.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:#111;font:16px/1.8 system-ui,-apple-system,"Hiragino Sans","Noto Sans JP","Yu Gothic UI",sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:clamp(26px,6vw,38px);line-height:1.35;margin:0 0 12px;letter-spacing:-.01em}
+h2{font-size:21px;margin:44px 0 10px}
+p{margin:0 0 14px}
+a{color:#111;text-underline-offset:3px}
+#stage{position:relative;margin:24px 0 16px;border:1px solid #e5e5e5;border-radius:24px;background:#f6f6f6;display:flex;justify-content:center;overflow:hidden}
+#who{width:min(420px,88vw);aspect-ratio:1;background-repeat:no-repeat;background-size:400% 300%}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+button{font:inherit;font-size:15px;min-height:42px;padding:0 16px;border-radius:999px;border:1px solid #d4d4d4;background:#fff;color:#111;cursor:pointer}
+button[aria-pressed=true]{background:#111;color:#fff;border-color:#111}
+.get{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 8px}
+.get a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:14px;background:#111;color:#fff;text-decoration:none}
+.get a.second{background:#fff;color:#111;border:1px solid #d4d4d4}
+:focus-visible{outline:2px solid #111;outline-offset:3px}
+.small{font-size:14px;color:#555}
+li{margin:0 0 6px}
+</style>
+</head>
+<body>
+<main>
+<h1>無料の動く立ち絵 5体</h1>
+<p>口パクとまばたき、5つの表情が付いたオリジナルの立ち絵です。解説動画、ゲーム実況、配信に使えます。登録もお支払いも不要です。</p>
+<div id="stage"><div id="who" role="img" aria-label="話しながらまばたきする立ち絵"></div></div>
+<div class="row" id="people" role="group" aria-label="キャラクター"></div>
+<div class="row" id="moods" role="group" aria-label="表情"></div>
+<div class="row"><button type="button" id="talk" aria-pressed="true">話す</button></div>
+<div class="get" id="get"></div>
+<p class="small">YMM4・AviUtl用には、ゆっくりMovieMaker4の素材フォルダと、レイヤー分けしたPSDが入っています。透過PNGは、OBSやノベルゲームなどでそのまま使えます。</p>
+<h2>利用条件</h2>
+<ul>
+<li>動画、配信、ゲーム、サムネイルに使えます。商用もできます。</li>
+<li>色や形の加工は自由です。画像生成AIで作った立ち絵です。</li>
+<li>概要欄などに「立ち絵：Almighty」と書いてください。</li>
+<li>素材だけの販売と、自分の作品としての配布はしないでください。</li>
+</ul>
+<h2>使い方</h2>
+<p>手順は.zipの中の「はじめにお読みください.txt」と、<a href="https://github.com/founden-bot/free-ugoku-tachie#ymm4での使い方">GitHubの説明</a>にあります。WindowsのYMM4とAviUtlの実機ではまだ確認していません。うまく動かないときは<a href="https://github.com/founden-bot/free-ugoku-tachie/issues">お知らせください</a>。</p>
+<h2>自分のキャラクターで作る</h2>
+<p>イラスト1枚か短い文章から、同じ形式の立ち絵を作れます。動きを見てから、受け取るときだけお支払いです。</p>
+<div class="get"><a class="second" href="https://almighty.you/ja/ugoku-tachie-maker?utm_source=github&amp;utm_medium=pages&amp;utm_campaign=tachie">動く立ち絵メーカーを開く</a></div>
+<p class="small">3Dのキャラクターなら、<a href="https://founden-bot.github.io/free-vrm-avatars/">無料のVRMアバター5体</a>もあります。</p>
+</main>
+<script>
+const people=[["girl","配信者の女の子",["girl-png.zip"]],["mage","魔法使い",["mage-png-1.zip","mage-png-2.zip"]],["cat","猫",["cat-png.zip"]],["frog","カエルの魔法使い",["frog-png.zip"]],["robot","ロボット",["robot-png.zip"]]];
+const moods=[["ふつう",0],["笑顔",3],["怒り",5],["悲しみ",7],["驚き",9]];
+const base="https://github.com/founden-bot/free-ugoku-tachie/raw/main/sets/";
+const who=document.getElementById("who"),talk=document.getElementById("talk"),get=document.getElementById("get");
+let one=0,mood=0,on=!matchMedia("(prefers-reduced-motion: reduce)").matches,mouth=false,blink=false;
+function draw(){const k=blink&&mood===0&&!mouth?2:moods[mood][1]+(mouth?1:0);who.style.backgroundPosition=(k%4)*100/3+"% "+Math.floor(k/4)*50+"%"}
+function pills(box,list,now,pick){box.replaceChildren(...list.map(([,label],i)=>{const b=document.createElement("button");b.type="button";b.textContent=label;b.setAttribute("aria-pressed",String(i===now()));b.onclick=()=>{pick(i);[...box.children].forEach((c,n)=>c.setAttribute("aria-pressed",String(n===i)));draw()};return b}))}
+function show(i){one=i;const[id,label,png]=people[i];who.style.backgroundImage="url(talk/"+id+".webp)";who.setAttribute("aria-label",label+"が話しながらまばたきしている様子");
+const link=(file,text,second)=>{const a=document.createElement("a");a.href=base+file;a.textContent=text;if(second)a.className="second";return a};
+get.replaceChildren(link(id+"-ymm4-psd.zip","YMM4・AviUtl用をダウンロード"),...png.map((f,n)=>link(f,png.length>1?"透過PNG（"+(n+1)+"）":"透過PNG",true)))}
+pills(document.getElementById("people"),people,()=>one,show);
+pills(document.getElementById("moods"),moods.map(m=>[m[1],m[0]]),()=>mood,i=>{mood=i});
+talk.setAttribute("aria-pressed",String(on));talk.onclick=()=>{on=!on;if(!on)mouth=false;talk.setAttribute("aria-pressed",String(on));draw()};
+let beat=0;setInterval(()=>{beat++;mouth=on&&beat%22<17&&Math.random()>.42;blink=beat%26<2;draw()},110);
+show(0);draw();
+</script>
+</body>
+</html>
