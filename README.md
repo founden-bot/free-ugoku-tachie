@@ -14,38 +14,49 @@
 
 ![配信者の女の子の表情12枚](images/girl.jpg)
 
-**[girl.zip をダウンロード](https://github.com/founden-bot/free-ugoku-tachie/raw/main/sets/girl.zip)**（10 MB）
+- YMM4・AviUtl用：**[girl-ymm4-psd.zip](https://github.com/founden-bot/free-ugoku-tachie/raw/main/sets/girl-ymm4-psd.zip)**（4 MB）
+- 表情ごとの透過PNG：**[girl-png.zip](https://github.com/founden-bot/free-ugoku-tachie/raw/main/sets/girl-png.zip)**（5 MB）
 
 ### 魔法使い
 
 ![魔法使いの表情12枚](images/mage.jpg)
 
-**[mage.zip をダウンロード](https://github.com/founden-bot/free-ugoku-tachie/raw/main/sets/mage.zip)**（21 MB）
+- YMM4・AviUtl用：**[mage-ymm4-psd.zip](https://github.com/founden-bot/free-ugoku-tachie/raw/main/sets/mage-ymm4-psd.zip)**（7 MB）
+- 表情ごとの透過PNG：**[mage-png.zip](https://github.com/founden-bot/free-ugoku-tachie/raw/main/sets/mage-png.zip)**（13 MB）
 
 ### 猫
 
 ![猫の表情12枚](images/cat.jpg)
 
-**[cat.zip をダウンロード](https://github.com/founden-bot/free-ugoku-tachie/raw/main/sets/cat.zip)**（18 MB）
+- YMM4・AviUtl用：**[cat-ymm4-psd.zip](https://github.com/founden-bot/free-ugoku-tachie/raw/main/sets/cat-ymm4-psd.zip)**（9 MB）
+- 表情ごとの透過PNG：**[cat-png.zip](https://github.com/founden-bot/free-ugoku-tachie/raw/main/sets/cat-png.zip)**（8 MB）
 
 ### カエルの魔法使い
 
 ![カエルの魔法使いの表情12枚](images/frog.jpg)
 
-**[frog.zip をダウンロード](https://github.com/founden-bot/free-ugoku-tachie/raw/main/sets/frog.zip)**（19 MB）
+- YMM4・AviUtl用：**[frog-ymm4-psd.zip](https://github.com/founden-bot/free-ugoku-tachie/raw/main/sets/frog-ymm4-psd.zip)**（9 MB）
+- 表情ごとの透過PNG：**[frog-png.zip](https://github.com/founden-bot/free-ugoku-tachie/raw/main/sets/frog-png.zip)**（9 MB）
 
 ### ロボット
 
 ![ロボットの表情12枚](images/robot.jpg)
 
-**[robot.zip をダウンロード](https://github.com/founden-bot/free-ugoku-tachie/raw/main/sets/robot.zip)**（8 MB）
+- YMM4・AviUtl用：**[robot-ymm4-psd.zip](https://github.com/founden-bot/free-ugoku-tachie/raw/main/sets/robot-ymm4-psd.zip)**（3 MB）
+- 表情ごとの透過PNG：**[robot-png.zip](https://github.com/founden-bot/free-ugoku-tachie/raw/main/sets/robot-png.zip)**（4 MB）
 
 ## .zipの中身
 
-- **YMM4_動く立ち絵**：ゆっくりMovieMaker4の「動く立ち絵」用の素材フォルダ（目・口・体）
-- **PSDファイル**：目・口・体にレイヤーを分けたPSD。AviUtlのPSDToolKit向け
-- **表情差分PNG**：表情ごとの完成した透過PNG。位置がぴったり重なるので、ほかのソフトでもそのまま差し替えられます
-- **はじめにお読みください.txt**：手順と利用条件
+**ymm4-psd.zip**
+
+- 「YMM4_動く立ち絵」フォルダ：ゆっくりMovieMaker4の「動く立ち絵」用の素材（目・口・体）
+- PSDファイル：目・口・体にレイヤーを分けたもの。AviUtlのPSDToolKit向け
+
+**png.zip**
+
+- 表情ごとの完成した透過PNG。位置がぴったり重なるので、OBS、Veadotube、ノベルゲームなどでそのまま差し替えられます
+
+どちらにも、手順と利用条件を書いた「はじめにお読みください.txt」が入っています。
 
 ## YMM4での使い方
 
@@ -85,11 +96,10 @@ PSDを読み込み、口パクには口の「デフォルト_開」と「デフ�
 
 Five original talking character sprites, free for videos, streams and games, paid work included. Each has five expressions (neutral, smile, anger, sadness, surprise), an open mouth for every one, and a blink. Credit: **Almighty**. Made with AI.
 
-Every .zip holds:
+Each comes as two downloads:
 
-- a sprite folder for YukkuriMovieMaker4 (YMM4), the Japanese video editor for narrated videos;
-- a PSD with eyes, mouth and body on their own layers;
-- finished transparent PNGs that line up exactly, for OBS, Veadotube, visual novels or any editor.
+- **png.zip**: finished transparent PNGs that line up exactly, for OBS, Veadotube, visual novels or any editor;
+- **ymm4-psd.zip**: a PSD with eyes, mouth and body on their own layers, and a sprite folder for YukkuriMovieMaker4 (YMM4), a Japanese editor for narrated videos.
 
 You may change them. Do not sell them on their own or publish them as your own work. You may pass them on with their text file. The full terms are in [LICENSE.md](LICENSE.md).
 
